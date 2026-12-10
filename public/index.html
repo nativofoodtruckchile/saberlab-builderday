@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos · SaberLab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top"><a class="wordmark" href="/"><span aria-hidden="true">S</span>SaberLab</a><button id="logout" class="secondary" hidden>Cerrar sesión</button></header>
+  <main>
+    <section class="hero">
+      <h1>Mis proyectos</h1>
+      <p>Crea un proyecto y encuentra aquí tu trabajo guardado.</p>
+      <button type="button" id="open-create" disabled>+ Nuevo proyecto</button>
+    </section>
+    <p id="status" role="status">Comprobando configuración…</p>
+    <section class="panel" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Proyectos guardados</h2>
+      <p id="empty">Tus proyectos aparecerán aquí después de iniciar sesión.</p>
+      <ul id="projects"></ul>
+      <form id="login" hidden>
+        <label>Correo electrónico<input name="email" type="email" autocomplete="username" required></label>
+        <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+        <button>Iniciar sesión</button>
+      </form>
+    </section>
+  </main>
+  <dialog id="create-dialog">
+    <form id="create">
+      <h2>Nuevo proyecto</h2>
+      <label>Título<input name="title" maxlength="120" required></label>
+      <p id="create-status" role="status"></p>
+      <div class="actions"><button type="button" class="secondary" id="cancel">Cancelar</button><button>Guardar proyecto</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
